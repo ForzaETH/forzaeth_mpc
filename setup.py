@@ -18,4 +18,8 @@ setup(
         # Offline simulator, tuning and plots.
         'sim': ['matplotlib', 'optuna', 'tqdm'],
     },
+    data_files=[
+        ('share/ament_index/resource_index/packages', ['resource/forzaeth_mpc']),
+        ('share/forzaeth_mpc', ['package.xml']),
+    ],
 )
